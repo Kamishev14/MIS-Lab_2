@@ -61,7 +61,7 @@ class _MealsByCategoryScreenState extends State<MealsByCategoryScreen> {
                     padding: EdgeInsets.all(8),
                     gridDelegate:
                         SliverGridDelegateWithFixedCrossAxisCount(
-                            crossAxisCount: 4, childAspectRatio: 1.6),
+                            crossAxisCount: 4, childAspectRatio: 1.2),
                     itemCount: meals.length,
                     itemBuilder: (_, i) {
                       final m = meals[i];

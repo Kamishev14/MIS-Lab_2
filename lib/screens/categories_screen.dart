@@ -4,6 +4,8 @@ import '../models/category.dart';
 import '../widgets/category_card.dart';
 import 'meals_by_category_screen.dart';
 import 'random_meal_screen.dart';
+import 'favorites_screen.dart';
+
 
 class CategoriesScreen extends StatefulWidget {
   const CategoriesScreen({super.key});
@@ -38,13 +40,30 @@ class _CategoriesScreenState extends State<CategoriesScreen> {
         title: Text("Meal Categories"),
         actions: [
           IconButton(
+            icon: Icon(Icons.favorite),
+            onPressed: () {
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (_) => FavoritesScreen(),
+                ),
+              );
+            },
+          ),
+          IconButton(
             icon: Icon(Icons.shuffle),
             onPressed: () {
-              Navigator.push(context, MaterialPageRoute(builder: (_) => RandomMealScreen()));
+              Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (_) => RandomMealScreen(),
+                ),
+              );
             },
-          )
+          ),
         ],
       ),
+
       body: Column(
         children: [
           Padding(
